@@ -1,0 +1,14 @@
+[project]
+name = "boss-mcp"
+version = "1.0.0"
+description = "MCP server for Boss直聘 (zhipin.com) - AI-driven job search and application automation"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+boss-mcp = "main:main"
+boss-login = "login:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

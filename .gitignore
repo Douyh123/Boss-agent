@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Privacy: cookies & login data
+cookies/
+*.json
+!pyproject.json
+!requirements.json
+
+# Privacy: search results (may contain personal data)
+search_results/
+
+# Privacy: screenshots & debug images
+*.png
+*.jpg
+*.jpeg
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# Debug scripts
+debug_*.py
+fetch_jobs.py
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
